@@ -1,0 +1,65 @@
+{
+  "cultivo": "Frijol",
+  "algoritmo": "Ridge",
+  "experimento": "E2",
+  "columnas": [
+    "SUP_LOG",
+    "temp_media",
+    "precip_total",
+    "MODALIDAD",
+    "VARIEDAD",
+    "CICLO"
+  ],
+  "categorias": {
+    "MODALIDAD": [
+      "Riego",
+      "Temporal"
+    ],
+    "VARIEDAD": [
+      "Frijol alubia",
+      "Frijol bayo",
+      "Frijol canario",
+      "Frijol flor de junio",
+      "Frijol flor de mayo",
+      "Frijol marcela",
+      "Frijol negro san luis",
+      "Frijol negro zacatecas",
+      "Frijol otros claros",
+      "Frijol otros negros",
+      "Frijol peruano",
+      "Frijol pinto americano",
+      "Frijol pinto nacional",
+      "Frijol pinto saltillo",
+      "Frijol s/clasificar"
+    ],
+    "CICLO": [
+      "Otoño - Invierno",
+      "Primavera - Verano"
+    ]
+  },
+  "defaults": {
+    "SUP_LOG": 7407.5,
+    "temp_media": 20.2,
+    "precip_total": 398.9,
+    "MODALIDAD": "Temporal",
+    "VARIEDAD": "Frijol s/clasificar",
+    "CICLO": "Primavera - Verano"
+  },
+  "rangos": {
+    "SUP_LOG": [
+      1.0,
+      758763.0
+    ],
+    "temp_media": [
+      13.66666667,
+      22.3
+    ],
+    "precip_total": [
+      1.7,
+      625.0
+    ]
+  },
+  "anios_entrenamiento": "1985-2024",
+  "rmse_prueba": 0.2782706391506966,
+  "sklearn": "1.9.1"
+}
